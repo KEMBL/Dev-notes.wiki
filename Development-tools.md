@@ -12,7 +12,7 @@ We will need these applications, install them:
 * [Visual studio code](https://code.visualstudio.com) (VS Code)
 * [NodeJs](https://nodejs.org/en/)
 * [Sourcetree](https://www.sourcetreeapp.com) for GIT works
-
+* [Google chrome](https://www.google.com/chrome/) - it has a good integration with Vs Code
 
 ## Git tools
 
