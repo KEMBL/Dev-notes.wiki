@@ -16,11 +16,10 @@ They are able to rise work efficiency:
 
 * **`Debugger for Chrome`** by Microsoft
 * **`GitLens — Git supercharged`** by Eric Amodio  - very useful shows history of git changes for a current file
-* **`TSLint`** by egamma
+* **`ESLint`** by Dirk Baeumer
 * **`npm`** by egamma
 * **`Npm Intellisense`** by Christian Kohler
 * **`Prettier - Code formatter`** by Esben Petersen
-* **`Prettify JSON`** by Mohsen Azimi
 * **`React Native Tools`** by Visual Studio Mobile Tools
 
 (!) Sometimes after extension installation Visual Studio Code should be reloaded to work well
