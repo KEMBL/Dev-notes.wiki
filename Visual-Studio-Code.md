@@ -22,5 +22,12 @@ They are able to rise work efficiency:
 * **`Prettier - Code formatter`** by Esben Petersen
 * **`React Native Tools`** by Visual Studio Mobile Tools
 
-(!) Sometimes after extension installation Visual Studio Code should be reloaded to work well
+(!) Sometimes after extension installation, Visual Studio Code should be reloaded to work well
 
+#### Nice font
+
+https://github.com/tonsky/FiraCode
+
+### Nice color scheme
+
+Select one here https://twitter.com/dan_abramov/status/1259287272148611074
